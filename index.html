@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Camera Guide & Shop006</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Hero Section */
+        .hero {
+            background: url("images/banner.jpg") center/cover no-repeat;
+            color: white;
+            padding: 140px 0;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+        }
+
+        /* Card Hover */
+        .zoom-img {
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .zoom-img:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ปุ่มสีเทา + เงา */
+        .btn-secondary {
+            background-color: #6c757d;
+            border: none;
+            color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .btn-secondary:hover {
+            background-color: #5a6268;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Camera Guide</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">หน้าแรก</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">เกี่ยวกับ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="models.html">รุ่นกล้อง</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">แกลเลอรี่</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">ติดต่อ/สั่งซื้อ</a></li>
+                </ul>
+                <form class="d-flex ms-3">
+                    <input class="form-control me-2" type="search" placeholder="ค้นหากล้อง">
+                    <button class="btn btn-secondary" type="submit">ค้นหา</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero text-center text-white">
+        <div class="container">
+            <h1>Camera Guide & Shop</h1>
+            <p>เลือกกล้องที่ใช่สำหรับคุณ พร้อมรีวิวและสั่งซื้อได้ทันที</p>
+            <a href="models.html" class="btn btn-secondary btn-lg mt-3 shadow">ดูรุ่นกล้อง</a>
+        </div>
+    </section>
+
+    <!-- Highlight Cameras -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4">กล้องยอดนิยม</h2>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow zoom-img">
+                    <img src="img/eos-r5.jpg" class="card-img-top" alt="Canon EOS R5">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Canon EOS R5</h5>
+                        <p class="text-muted">กล้อง Mirrorless ระดับโปร ถ่ายวิดีโอ 8K</p>
+                        <a href="models.html" class="btn btn-secondary">ดูรายละเอียด</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow zoom-img">
+                    <img src="img/sony a7v.jpg" class="card-img-top" alt="Sony A7 IV">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Sony A7 V</h5>
+                        <p class="text-muted">Full-frame สุดสมดุล เหมาะกับทั้งมือใหม่และโปร</p>
+                        <a href="models.html" class="btn btn-secondary">ดูรายละเอียด</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow zoom-img">
+                    <img src="img/Fujifilm_X100V.jpeg" class="card-img-top" alt="Fujifilm X100V">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Fujifilm X100V</h5>
+                        <p class="text-muted">ดีไซน์เรโทร สีฟิล์มสวย พกพาสะดวก</p>
+                        <a href="models.html" class="btn btn-secondary">ดูรายละเอียด</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4">
+        <p> Camera Guide | ติดตามเรา:KITTIPONG006
+            <a href="#" class="text-white ms-2">Facebook</a> ·
+            <a href="#" class="text-white ms-2">Instagram</a> ·
+            <a href="#" class="text-white ms-2">YouTube</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
